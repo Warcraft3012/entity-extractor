@@ -1,0 +1,23 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# pytest cache
+.pytest_cache/
+
+# Local files and outputs
+data/predictions.csv
+models/
+
+# IDE/editor files
+.vscode/
+*.swp
+*.swo
+*.tmp
